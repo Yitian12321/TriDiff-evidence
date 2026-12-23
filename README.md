@@ -1,6 +1,6 @@
 # TriDiff evidence checks
 
-This repository checks the arithmetic and internal consistency of selected results in the TriDiff manuscript. It contains anonymous aggregate counts, plotting values and statistical checks. It does not implement TriDiff, generate predictions or evaluate individual structures. Counts describe an archived computational study and do not demonstrate binding.
+This repository checks the arithmetic and internal consistency of selected results in the TriDiff manuscript. It contains anonymous counts and group summaries, plotting values and statistical checks. It does not implement TriDiff, generate predictions or evaluate individual structures. Counts describe an archived computational study and do not demonstrate binding.
 
 ## Quick start
 
@@ -31,6 +31,7 @@ An input error stops the run before export. Prior exports may still be present. 
 | Figure S1 | Event rates, leave-one-system-out comparisons, equal-opportunity counts and missing-system bounds | rates.csv, estimands.json, record_opportunities.csv, system_bounds.csv |
 | Table S1 | Twenty count entries derived from four exclusive outcomes in eight systems | Summary and by_system.csv |
 | Table 2 and supplement page 2 | Arithmetic of repeated records across two historical sets | cohort_lineage.csv |
+| Table 3A | Anonymous group totals, mean and population SD, median scale and subset accounting | Standard output from check_table3a.py |
 | Section 4.3 and Figure S2a | Joint counts and attainable disagreements at four levels of grouping | overlap_bounds.csv |
 | Table S2 | Conditional allocation distribution using seven anonymous groups and fixed margins | conditional_check.csv |
 | Note S1 | Internal consistency of five archived aggregate rows, number of directions and endpoint totals | Summary in standard output |
@@ -63,6 +64,21 @@ The calculation assumes nonnegative values, a common cohort at every cutoff and 
 For population SD the program first works with variance, using divisor N. The minimum is the least mean squared distance from a common center to the intervals. Between consecutive interval endpoints the center minimizing this loss is the mean of the endpoints onto which it projects from outside. If all intervals share a point, the minimum is zero. Variance is convex in the observations, so a maximum occurs at some combination of endpoints. For each possible sum, the program retains only the largest sum of squares. Comparisons use exact fractions and squared SD limits. The displayed limits are rounded.
 
 Run `python -I test_grouped.py` for small artificial examples, including exhaustive endpoint checks, malformed rows and decimal rounding tests.
+
+## Table 3A group summaries
+
+Run `python -I check_table3a.py` to print the five rows. Run `python -I test_table3a.py` for arithmetic tests and checks on altered copies. The new input is [a separate summary table](summaries/table3a.csv). This command checks the original eleven inputs and the new table. The earlier commands still use their original inputs.
+
+T3A-01 through T3A-05 refer to Table 3A in printed order. These row labels are unrelated to system labels elsewhere in the repository. Row 3 is a subset of row 2. Adding all five sizes would count some records twice. Each row contains at least 36 observations. Only aggregate quantities are included.
+
+The source values were recorded to at most three decimal places. Let x be a score multiplied by 1,000, n the group size, S the sum of x and Q the sum of the individual squared values of x. The count column uses x at least 700. Before aggregation, each included record had to match an entry in the corresponding historical group list. Two extra control entries outside the first list were excluded. Repeated identifiers or missing entries within a list would have stopped the check.
+
+- Mean = S / (1,000 n).
+- Population standard deviation = sqrt(nQ − S²) / (1,000 n).
+- The stored group median is scaled by 2,000 to retain half steps for even group sizes. Dividing it by 2,000 recovers the reported median. Its order statistics cannot be independently verified from these totals.
+- The event count and denominator are transcribed group aggregates. The check also compares the sizes in rows 2 and 3 with the archived subset accounting and checks the additive totals of their difference.
+
+The script uses exact integer sums, high precision decimal arithmetic and half-up rounding at the display step. It checks the released summary against a fixed fingerprint. The totals support arithmetic checks only. They cannot establish individual measurements, the source group assignments or independence. Group maxima and the small control groups in Table 3B are omitted.
 
 ## Scope of review
 
