@@ -1,0 +1,7 @@
+set,records,global_pass,interpretation
+First only,20,2,exclusive
+Reused,12,5,exclusive
+Second only,24,13,exclusive; previously scored inputs
+First set,32,7,includes reused
+Second set,36,18,includes reused
+Union,56,20,deduplicated counts only; not an experimental group

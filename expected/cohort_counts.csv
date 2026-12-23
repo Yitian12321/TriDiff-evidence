@@ -1,0 +1,6 @@
+group,source,systems,n,one_sided,overlap,both,either
+Both methods,Local comparison,3,12,2,7,2,7
+Both methods,TriDiff,3,48,2,41,2,41
+"Surveyed, unshared",Local comparison,4,64,29,50,26,53
+Outside survey,Local comparison,3,28,21,25,21,25
+No archived trajectories,Local comparison,1,0,,,,

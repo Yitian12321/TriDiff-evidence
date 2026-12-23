@@ -1,0 +1,71 @@
+cohort,N,cutoff_A,passes
+Fixed-motif IF,16,2,0
+Fixed-motif IF,16,4,0
+Fixed-motif IF,16,6,0
+Fixed-motif IF,16,8,0
+Fixed-motif IF,16,10,0
+Fixed-motif IF,16,12,0
+Fixed-motif IF,16,15,0
+Fixed-motif IF,16,20,8
+Fixed-motif IF,16,25,15
+Fixed-motif IF,16,30,16
+Carrier graft v2,36,2,0
+Carrier graft v2,36,4,0
+Carrier graft v2,36,6,3
+Carrier graft v2,36,8,3
+Carrier graft v2,36,10,3
+Carrier graft v2,36,12,4
+Carrier graft v2,36,15,10
+Carrier graft v2,36,20,28
+Carrier graft v2,36,25,35
+Carrier graft v2,36,30,36
+Blind MDM2/BCL-2,32,2,0
+Blind MDM2/BCL-2,32,4,0
+Blind MDM2/BCL-2,32,6,0
+Blind MDM2/BCL-2,32,8,1
+Blind MDM2/BCL-2,32,10,3
+Blind MDM2/BCL-2,32,12,6
+Blind MDM2/BCL-2,32,15,13
+Blind MDM2/BCL-2,32,20,28
+Blind MDM2/BCL-2,32,25,32
+Blind MDM2/BCL-2,32,30,32
+Scenario I co-folds,48,2,0
+Scenario I co-folds,48,4,0
+Scenario I co-folds,48,6,1
+Scenario I co-folds,48,8,3
+Scenario I co-folds,48,10,5
+Scenario I co-folds,48,12,14
+Scenario I co-folds,48,15,26
+Scenario I co-folds,48,20,48
+Scenario I co-folds,48,25,48
+Scenario I co-folds,48,30,48
+Core-released IF,16,2,0
+Core-released IF,16,4,0
+Core-released IF,16,6,1
+Core-released IF,16,8,1
+Core-released IF,16,10,3
+Core-released IF,16,12,4
+Core-released IF,16,15,5
+Core-released IF,16,20,10
+Core-released IF,16,25,15
+Core-released IF,16,30,16
+Monomer screen,16,2,0
+Monomer screen,16,4,0
+Monomer screen,16,6,1
+Monomer screen,16,8,2
+Monomer screen,16,10,6
+Monomer screen,16,12,7
+Monomer screen,16,15,9
+Monomer screen,16,20,15
+Monomer screen,16,25,16
+Monomer screen,16,30,16
+Selected backbone,36,2,0
+Selected backbone,36,4,0
+Selected backbone,36,6,1
+Selected backbone,36,8,4
+Selected backbone,36,10,18
+Selected backbone,36,12,20
+Selected backbone,36,15,21
+Selected backbone,36,20,34
+Selected backbone,36,25,35
+Selected backbone,36,30,36

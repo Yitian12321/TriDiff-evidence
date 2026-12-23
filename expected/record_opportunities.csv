@@ -1,0 +1,17 @@
+outcome,sampling_unit,n_systems_any,ways,all_ways,probability
+one_sided,records,0,3391069500,6028568000,0.5625
+one_sided,records,1,2260713000,6028568000,0.375
+one_sided,records,2,376785500,6028568000,0.0625
+one_sided,records,3,0,6028568000,0.0
+one_sided,blocks,0,12348,21952,0.5625
+one_sided,blocks,1,8232,21952,0.375
+one_sided,blocks,2,1372,21952,0.0625
+one_sided,blocks,3,0,21952,0.0
+overlap,records,0,0,6028568000,0.0
+overlap,records,1,0,6028568000,0.0
+overlap,records,2,16562000,6028568000,0.0027472527472527475
+overlap,records,3,6012006000,6028568000,0.9972527472527473
+overlap,blocks,0,0,21952,0.0
+overlap,blocks,1,0,21952,0.0
+overlap,blocks,2,0,21952,0.0
+overlap,blocks,3,21952,21952,1.0

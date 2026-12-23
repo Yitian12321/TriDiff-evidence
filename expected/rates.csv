@@ -1,0 +1,9 @@
+outcome,group,events,records,record_pct,equal_system_pct
+one_sided,T_shared,2,48,4.16666667,4.16666667
+one_sided,C_shared,2,12,16.66666667,16.66666667
+one_sided,C_only,50,92,54.34782609,43.96825397
+one_sided,C_full,52,104,50.0,35.77777778
+overlap,T_shared,41,48,85.41666667,85.41666667
+overlap,C_shared,7,12,58.33333333,58.33333333
+overlap,C_only,75,92,81.52173913,74.20634921
+overlap,C_full,82,104,78.84615385,69.44444444

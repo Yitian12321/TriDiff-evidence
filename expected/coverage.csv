@@ -1,0 +1,4 @@
+unit,n,both,global,local,global_only,local_only,either_only
+record,208,4,8,32,4,28,32
+block,64,3,6,16,4,14,18
+system,8,2,3,5,2,4,6

@@ -1,0 +1,34 @@
+{
+  "common_early": [
+    12,
+    5
+  ],
+  "common_groups": {
+    "filtered": 10,
+    "random": 2
+  },
+  "distinct_record_keys": 56,
+  "early": [
+    32,
+    7
+  ],
+  "early_only": [
+    20,
+    2
+  ],
+  "later": [
+    36,
+    18
+  ],
+  "missing_in_second": 12,
+  "n_monomer": 384,
+  "n_scored": 384,
+  "n_selected_monomer": 48,
+  "newly_evaluated": [
+    24,
+    13
+  ],
+  "outside_prior_pool": 0,
+  "previous_records_for_additional": 24,
+  "distinct_inputs": 56
+}

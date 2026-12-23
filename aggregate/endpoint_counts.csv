@@ -1,0 +1,5 @@
+regime,N,both,global_only,local_only,neither
+I,48,1,4,2,41
+II,64,0,0,1,63
+III,96,3,0,25,68
+All,208,4,4,28,172

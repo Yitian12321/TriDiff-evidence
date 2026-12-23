@@ -1,0 +1,3 @@
+outcome,observed,unobserved,reference_macro_pct,T_min_pct,T_max_pct,lower_diff_pp,upper_diff_pp
+one_sided,3,7,35.77777778,1.25,71.25,-34.52777778,35.47222222
+overlap,3,7,69.44444444,25.625,95.625,-43.81944444,26.18055556

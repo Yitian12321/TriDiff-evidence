@@ -1,0 +1,108 @@
+{
+  "groups": {
+    "comparator_only_outside_survey": {
+      "archive": {
+        "both": 21,
+        "n": 28,
+        "one_sided": 21,
+        "overlap": 25,
+        "record_counts": [
+          4,
+          4,
+          20
+        ]
+      },
+      "study": {
+        "both": 0,
+        "n": 0,
+        "one_sided": 0,
+        "overlap": 0,
+        "record_counts": []
+      },
+      "survey": {},
+      "systems": 3
+    },
+    "shared": {
+      "archive": {
+        "both": 2,
+        "n": 12,
+        "one_sided": 2,
+        "overlap": 7,
+        "record_counts": [
+          4,
+          4,
+          4
+        ]
+      },
+      "study": {
+        "both": 2,
+        "n": 48,
+        "one_sided": 2,
+        "overlap": 41,
+        "record_counts": [
+          16,
+          16,
+          16
+        ]
+      },
+      "survey": {
+        "reachable": 3
+      },
+      "systems": 3
+    },
+    "survey_and_comparator_only": {
+      "archive": {
+        "both": 26,
+        "n": 64,
+        "one_sided": 29,
+        "overlap": 50,
+        "record_counts": [
+          4,
+          4,
+          20,
+          36
+        ]
+      },
+      "study": {
+        "both": 0,
+        "n": 0,
+        "one_sided": 0,
+        "overlap": 0,
+        "record_counts": []
+      },
+      "survey": {
+        "infeasible": 1,
+        "surface-only": 3
+      },
+      "systems": 4
+    },
+    "survey_only": {
+      "archive": {
+        "both": 0,
+        "n": 0,
+        "one_sided": 0,
+        "overlap": 0,
+        "record_counts": []
+      },
+      "study": {
+        "both": 0,
+        "n": 0,
+        "one_sided": 0,
+        "overlap": 0,
+        "record_counts": []
+      },
+      "survey": {
+        "surface-only": 1
+      },
+      "systems": 1
+    }
+  },
+  "old_survey": {
+    "reachable": 8
+  },
+  "survey": {
+    "infeasible": 1,
+    "reachable": 3,
+    "surface-only": 4
+  }
+}

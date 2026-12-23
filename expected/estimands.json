@@ -1,0 +1,88 @@
+{
+  "one_sided": {
+    "at_least_one_comparison_systems": 1,
+    "at_least_one_study_systems": 2,
+    "blocks": {
+      "expected_covered": 0.5,
+      "n_subsets": 21952,
+      "probabilities": [
+        0.5625,
+        0.375,
+        0.0625,
+        0.0
+      ]
+    },
+    "bound_pp": [
+      -34.52777778,
+      35.47222222
+    ],
+    "comparison_all_macro_pct": 35.77777778,
+    "comparison_all_micro_pct": 50.0,
+    "loo_pp": [
+      -21.875,
+      -21.875,
+      6.25
+    ],
+    "records": {
+      "expected_covered": 0.5,
+      "n_subsets": 6028568000,
+      "probabilities": [
+        0.5625,
+        0.375,
+        0.0625,
+        0.0
+      ]
+    },
+    "shared_difference_pp": -12.5,
+    "shared_signs": [
+      1,
+      0,
+      2
+    ],
+    "unmatched_record_difference_pp": -45.83333333,
+    "unobserved_mean_tie_pct": 49.32539683
+  },
+  "overlap": {
+    "at_least_one_comparison_systems": 2,
+    "at_least_one_study_systems": 3,
+    "blocks": {
+      "expected_covered": 3.0,
+      "n_subsets": 21952,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "bound_pp": [
+      -43.81944444,
+      26.18055556
+    ],
+    "comparison_all_macro_pct": 69.44444444,
+    "comparison_all_micro_pct": 78.84615385,
+    "loo_pp": [
+      6.25,
+      34.375,
+      40.625
+    ],
+    "records": {
+      "expected_covered": 2.9972527472527473,
+      "n_subsets": 6028568000,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0027472527472527475,
+        0.9972527472527473
+      ]
+    },
+    "shared_difference_pp": 27.08333333,
+    "shared_signs": [
+      0,
+      1,
+      2
+    ],
+    "unmatched_record_difference_pp": 6.57051282,
+    "unobserved_mean_tie_pct": 62.59920635
+  }
+}

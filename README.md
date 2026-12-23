@@ -1,0 +1,37 @@
+# TriDiff evidence checks
+
+This repository checks the arithmetic and internal consistency of selected results in the TriDiff manuscript. It contains anonymous aggregate counts, plotting values and statistical checks. It does not implement TriDiff, generate predictions or evaluate individual structures. Counts describe an archived computational study and do not demonstrate binding.
+
+## Quick start
+
+Use Python 3.10 or newer from the repository root, with assertions enabled. No dependencies beyond the standard library, network access, model files or credentials are needed.
+
+```text
+python -I audit_all.py
+python -I check_lineage.py
+```
+
+The two commands report whether aggregate reproduction and linkage checks passed. Add `--export` to each command to save the tables in the recalculated directory. The frozen references live in expected. See [Evidence boundaries and units](SOURCES.md) for definitions and limitations.
+
+## Coverage
+
+| Manuscript item | What is checked | Output |
+|---|---|---|
+| Table 1, scenario I and the table beside Figure S1 | Membership of the archived cohorts by source, counts of two events and their intersection | cohort_counts.csv |
+| Figure 3 | Agreement of 70 archived counts with the seven plotted series | Summary in standard output |
+| Figure S1 | Event rates, leave-one-system-out comparisons, equal-opportunity counts and missing-system bounds | rates.csv, estimands.json, record_opportunities.csv, system_bounds.csv |
+| Table S1 | Twenty count entries derived from four exclusive outcomes in eight systems | Summary and by_system.csv |
+| Table 2 and supplement page 2 | Arithmetic of repeated records across two historical sets | cohort_lineage.csv |
+| Table S2 | Conditional allocation distribution using seven anonymous groups and fixed margins | conditional_check.csv |
+| Note S1 | Internal consistency of five archived aggregate rows, number of directions and endpoint totals | Summary in standard output |
+| Figure S2, Table S3 and Note S2 | Paired-criterion counts, coverage, deletions and exact empirical resampling distributions | by_system.csv, coverage.csv, omissions.csv, resampling.csv, system_distribution.csv |
+
+The stored expected CSVs are regression references. The scripts calculate results from the aggregate inputs before reading those references. A match does not validate the original structures, their measurement, or every field in the manuscript. No new experimental observations are included. See SOURCES.md for provenance, units and limitations.
+
+## Repeated records in Table 2 and Supplement page 2
+
+Run both checks. The linkage check compares first-set, second-set and intersection totals with the archived Figure 3 and Table S2 aggregates. The first three rows of [expected/cohort_lineage.csv](expected/cohort_lineage.csv) are mutually exclusive. The second set includes 12 earlier evaluations and 24 additional evaluations of prior inputs. Neither set belongs to the main benchmark. The number of unique records is not an independent sample size. The two historical sets were assembled differently.
+
+## Scope of review
+
+The code was prepared with assistance from OpenAI Codex. The checks operate on supplied aggregates. Repeating them is a check on the reported summaries, not an independent replication of the underlying study. Source file fingerprints, personal details, record identifiers and individual inputs are omitted.

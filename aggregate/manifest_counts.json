@@ -1,0 +1,44 @@
+{
+  "cid_overlap": 208,
+  "erroneous_join_rows": 368,
+  "group_size_hist": {
+    "2": 24,
+    "4": 40
+  },
+  "incomplete_fields": 0,
+  "key3_hist": {
+    "1": 48,
+    "2": 80
+  },
+  "key4_hist": {
+    "1": 208
+  },
+  "literal_label_matches": 0,
+  "matched_backbone_ids": 64,
+  "matched_scenario_triples": 64,
+  "misaligned_fields": {
+    "arm": 0,
+    "backbone": 0,
+    "cid": 0,
+    "glue_len": 0,
+    "sample": 0,
+    "scenario": 0,
+    "target": 0
+  },
+  "n_backbone_metadata": 64,
+  "n_distinct_input_references": 208,
+  "n_label_path_conflicts": 0,
+  "n_manifest": 208,
+  "n_metrics": 208,
+  "n_system_scenarios": 8,
+  "n_systems": 8,
+  "n_unique_strings": 208,
+  "num_paths": 64,
+  "path_size_hist": {
+    "2": 24,
+    "4": 40
+  },
+  "string_multiplicities": {
+    "1": 208
+  }
+}
