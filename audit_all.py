@@ -1,4 +1,5 @@
 """TriDiff manuscript checks from aggregate tables only. Requires Python 3.10+."""
+import runpy
 from pathlib import Path
 from fractions import Fraction as Q
 from math import comb
@@ -7,6 +8,7 @@ from decimal import Decimal as Dec, ROUND_HALF_UP
 import csv, json, re, subprocess, sys, tempfile, shutil
 here=Path(__file__).resolve().parent
 if not __debug__:raise SystemExit("Do not disable Python assertions.")
+runpy.run_path(str(here / "check_inputs.py"))["check_or_exit"]()
 read=lambda f:f.read_text(encoding='utf-8-sig')
 load=lambda f:json.loads(read(f))
 def data(f):

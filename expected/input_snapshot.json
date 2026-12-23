@@ -1,0 +1,16 @@
+{
+  "revision": "2f46b08c9a6f1358cf47a5e326575a17480b6ccb",
+  "sha256": {
+    "archive_counts.json": "6424fd6b6a80658bad73b25420c203be19c8cd286584415756f9f7f0dc73986d",
+    "endpoint_counts.csv": "3c7dcdb693805a48be2da544ab3402e7b6a18084c4ac7fe36e5eb2f6a5235232",
+    "figure3_coordinates.json": "4b55b124bb34ea4b5912d0c9e7e8da5d111d988c3c4a0c25a38d9b3916a6ee94",
+    "figure3_counts.csv": "584bf5398df645b94271c201a23cbad3fa77e869197d021ca7acc580a9dec950",
+    "lineage.json": "95f21331cd1509aa7bb222ea70d022f816f86ece4434e26c17e38e71f9764db3",
+    "local_review.json": "232d392293bad15bf357a7d49727d6593eff7c63e464d56ddad01a8a85f3c5b8",
+    "manifest_counts.json": "a806dab08663758306edb6ad81f69ee7719cc887532b8877bbb413b206f7e76e",
+    "membership.json": "160e6005e8e9b49f2fa682dbcf610ada44cb9df93d86fa12b77d75c64f0faa83",
+    "note_s1_counts.csv": "b71f64401c18f24f2f11ac0d5f67f1d87ea74c4c3d2f92f8e2234ef4f4fe662d",
+    "systems.json": "68956f15747e37d7caa5a14ca9b46e2ab1e368fdb85bda744cd6a3c07aa26358",
+    "table_s2.csv": "9b0c87f8028e21004b49f8e34694f081545fb2e412c7ffde036b47d81e80090e"
+  }
+}

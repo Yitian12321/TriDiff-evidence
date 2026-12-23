@@ -1,8 +1,10 @@
 """Review the manuscript's accounting of repeated records using anonymous group totals."""
 import csv,json,sys,io
+import runpy
 from pathlib import Path
 here=Path(__file__).resolve().parent
 if not __debug__:raise SystemExit("Assertions are required.")
+runpy.run_path(str(here / "check_inputs.py"))["check_or_exit"]()
 def readcsv(p):
     with (here/p).open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
 def load(name):

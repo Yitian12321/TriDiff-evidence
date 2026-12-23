@@ -14,6 +14,14 @@ python -I check_overlap.py
 
 The three commands check summary statistics, repeated records and bounds on paired outcomes. Add `--export` to each command to save the tables in the recalculated directory. The frozen references live in expected. See [Evidence boundaries and units](SOURCES.md) for definitions and limitations.
 
+## Checking the archived input files
+
+All three commands first check the 11 public aggregate files against the [original data snapshot](https://github.com/Yitian12321/TriDiff-evidence/tree/2f46b08c9a6f1358cf47a5e326575a17480b6ccb/aggregate). Run `python -I check_inputs.py` for this check alone or `python -I test_inputs.py` to run the regression tests on temporary copies.
+
+The input check catches changes that an arithmetic check can miss. For example, a zero proportion can hide an incorrect denominator. The checks include complete group labels, row totals, nonnegative cell counts, consistent denominators within series and unambiguous input fields. A separate check compares parsed content with the archived fingerprints in `expected/input_snapshot.json`. It ignores UTF-8 byte-order marks, line endings, JSON spacing and JSON key order. It retains CSV field values, column order and row order.
+
+An input error stops the run before export. Prior exports may still be present. Use a clean checkout for each reproduction. For an independent analysis of modified data, keep it separate from these frozen release checks. Matching the snapshot establishes file consistency only. It cannot confirm the original measurements or the assumptions behind them.
+
 ## Coverage
 
 | Manuscript item | What is checked | Output |
@@ -42,4 +50,4 @@ Only 2 of the 8 systems permit more than one overlap count. At the finer level o
 
 ## Scope of review
 
-The code was prepared with assistance from OpenAI Codex. The checks operate on supplied aggregates. Repeating them is a check on the reported summaries, not an independent replication of the underlying study. Source file fingerprints, personal details, record identifiers and individual inputs are omitted.
+The code was prepared with assistance from OpenAI Codex. The checks operate on supplied aggregates. Repeating them is a check on the reported summaries, not an independent replication of the underlying study. Private source file fingerprints, personal details, record identifiers and individual inputs are omitted.

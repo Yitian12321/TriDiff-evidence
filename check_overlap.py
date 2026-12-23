@@ -8,6 +8,7 @@ import argparse
 import csv
 import json
 from collections import defaultdict
+import runpy
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -65,6 +66,7 @@ def summarize(blocks):
 def verify():
     if not __debug__:
         raise SystemExit('Run without -O')
+    runpy.run_path(str(ROOT / "check_inputs.py"))["check_or_exit"]()
     raw = json.loads((ROOT / 'aggregate/systems.json').read_text(encoding='utf-8-sig'))
     assert tuple(raw['columns']) == FIELDS
     blocks = {}
