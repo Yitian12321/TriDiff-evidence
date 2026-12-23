@@ -48,6 +48,22 @@ Of 208 records, 8 pass one criterion (global) and 32 pass the other (local), wit
 
 Only 2 of the 8 systems permit more than one overlap count. At the finer level of 64 groups within systems, only 2 groups permit a different overlap, both in the same system. These are arithmetic constraints on the archived counts. They do not establish agreement in new systems or validate either criterion. See [the derivation](SOURCES.md#paired-outcome-bounds).
 
+## Which summaries can the cumulative counts check?
+
+Run `python -I check_grouped.py` to print separate lower and upper limits for five descriptive statistics per series. These limits use only the existing cumulative counts. To compare a local transcription with the counts, run `python -I check_grouped.py --summaries path/to/your.csv`. The transcription stays on your machine. Keep it outside the public checkout. The first line must be
+
+```csv
+cohort,N,passes_at_10,mean,sd_pop,q1,median,q3
+```
+
+Provide one row per series with the exact cohort name in [the count table](aggregate/figure3_counts.csv). Use integers for both counts and retain the printed decimal places for the other fields. The program checks both counts exactly. For each summary it checks whether the interval extending half a unit in the last printed place on either side intersects the possible range. This conservative check includes ties. A compatible value may differ from the original. The test does not establish that the five values are jointly attainable.
+
+The calculation assumes nonnegative values, a common cohort at every cutoff and a last count equal to the cohort size. Consecutive differences give bin frequencies. Closed endpoints give conservative limits for bins with an open lower boundary. Componentwise lower and upper endpoints bound the mean and linearly interpolated quartiles at zero-based ranks (N − 1)p.
+
+For population SD the program first works with variance, using divisor N. The minimum is the least mean squared distance from a common center to the intervals. Between consecutive interval endpoints the center minimizing this loss is the mean of the endpoints onto which it projects from outside. If all intervals share a point, the minimum is zero. Variance is convex in the observations, so a maximum occurs at some combination of endpoints. For each possible sum, the program retains only the largest sum of squares. Comparisons use exact fractions and squared SD limits. The displayed limits are rounded.
+
+Run `python -I test_grouped.py` for small artificial examples, including exhaustive endpoint checks, malformed rows and decimal rounding tests.
+
 ## Scope of review
 
 The code was prepared with assistance from OpenAI Codex. The checks operate on supplied aggregates. Repeating them is a check on the reported summaries, not an independent replication of the underlying study. Private source file fingerprints, personal details, record identifiers and individual inputs are omitted.
