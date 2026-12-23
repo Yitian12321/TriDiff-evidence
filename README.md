@@ -9,9 +9,10 @@ Use Python 3.10 or newer from the repository root, with assertions enabled. No d
 ```text
 python -I audit_all.py
 python -I check_lineage.py
+python -I check_overlap.py
 ```
 
-The two commands report whether aggregate reproduction and linkage checks passed. Add `--export` to each command to save the tables in the recalculated directory. The frozen references live in expected. See [Evidence boundaries and units](SOURCES.md) for definitions and limitations.
+The three commands check summary statistics, repeated records and bounds on paired outcomes. Add `--export` to each command to save the tables in the recalculated directory. The frozen references live in expected. See [Evidence boundaries and units](SOURCES.md) for definitions and limitations.
 
 ## Coverage
 
@@ -22,6 +23,7 @@ The two commands report whether aggregate reproduction and linkage checks passed
 | Figure S1 | Event rates, leave-one-system-out comparisons, equal-opportunity counts and missing-system bounds | rates.csv, estimands.json, record_opportunities.csv, system_bounds.csv |
 | Table S1 | Twenty count entries derived from four exclusive outcomes in eight systems | Summary and by_system.csv |
 | Table 2 and supplement page 2 | Arithmetic of repeated records across two historical sets | cohort_lineage.csv |
+| Section 4.3 and Figure S2a | Joint counts and attainable disagreements at four levels of grouping | overlap_bounds.csv |
 | Table S2 | Conditional allocation distribution using seven anonymous groups and fixed margins | conditional_check.csv |
 | Note S1 | Internal consistency of five archived aggregate rows, number of directions and endpoint totals | Summary in standard output |
 | Figure S2, Table S3 and Note S2 | Paired-criterion counts, coverage, deletions and exact empirical resampling distributions | by_system.csv, coverage.csv, omissions.csv, resampling.csv, system_distribution.csv |
@@ -30,7 +32,13 @@ The stored expected CSVs are regression references. The scripts calculate result
 
 ## Repeated records in Table 2 and Supplement page 2
 
-Run both checks. The linkage check compares first-set, second-set and intersection totals with the archived Figure 3 and Table S2 aggregates. The first three rows of [expected/cohort_lineage.csv](expected/cohort_lineage.csv) are mutually exclusive. The second set includes 12 earlier evaluations and 24 additional evaluations of prior inputs. Neither set belongs to the main benchmark. The number of unique records is not an independent sample size. The two historical sets were assembled differently.
+The linkage check compares first-set, second-set and intersection totals with the archived Figure 3 and Table S2 aggregates. The first three rows of [expected/cohort_lineage.csv](expected/cohort_lineage.csv) are mutually exclusive. The second set includes 12 earlier evaluations and 24 additional evaluations of prior inputs. Neither set belongs to the main benchmark. The number of unique records is not an independent sample size. The two historical sets were assembled differently.
+
+## What overlap is possible?
+
+Of 208 records, 8 pass one criterion (global) and 32 pass the other (local), with 4 in common. Across all records, the two pass sets could share between 0 and 8 records given their sizes. Holding each system's two pass counts fixed narrows this to 0 through 4. All 4 possible shared passes are observed. The 32 disagreements are the minimum possible under these constraints.
+
+Only 2 of the 8 systems permit more than one overlap count. At the finer level of 64 groups within systems, only 2 groups permit a different overlap, both in the same system. These are arithmetic constraints on the archived counts. They do not establish agreement in new systems or validate either criterion. See [the derivation](SOURCES.md#paired-outcome-bounds).
 
 ## Scope of review
 

@@ -30,3 +30,17 @@ The analytical scripts can be run locally without the raw data. A separate archi
 The first set contains 32 records and the second contains 36. Twelve earlier results were reused. The resulting union contains 56 distinct records. Twenty-four observations are additional evaluations of previously scored inputs. The union is for bookkeeping only.
 
 The first check counted anonymous group totals in aggregate/lineage.json. A separate recount of the two archived tables produced aggregate/local_review.json. Both used the same source records. The linkage test checks consistency between these summaries, Figure 3 and Table S2. Raw files, identifiers, file digests and per-record measurements are omitted. The released summaries cannot establish chronology, confirm identity matches or independently reproduce the measurements.
+
+## Paired outcome bounds
+
+The four mutually exclusive cells in each group are both, global only, local only and neither. Write n for the group size and g and l for its two pass counts. Let c be the number passing both. The cells are c, g-c, l-c and n-g-l+c. Requiring each cell to be nonnegative gives
+
+    max(0, g + l - n) <= c <= min(g, l)
+    disagreements = g + l - 2*c
+    minimum disagreements = abs(g - l)
+
+The extrema add over disjoint groups. Each integer overlap between the limits can be attained, so feasible disagreement counts differ by two. The four rows in expected/overlap_bounds.csv use the same 208 observations each time. They fix counts for the whole sample, each regime, each system or each label within its own system. Each finer level adds constraints. A group with unequal lower and upper bounds contributes one to variable_overlap.
+
+The global and local labels are two classifications on one record. A single group with positive totals under both criteria need not have variable overlap, since one criterion can cover the entire group. In the 64-group calculation one shared pass is forced by the margins. The other three shared passes fall in the only two groups with variable overlap. These groups total eight records from one system.
+
+This is a retrospective accounting check at the published definitions. It uses no permutations of actual records, probability model, significance threshold or new evaluation. Margins are observed, so these bounds do not establish a causal mechanism or tell us how the criteria behave on a different population.

@@ -1,0 +1,5 @@
+grouping,groups,variable_overlap,both_min,both_observed,both_max,discordant_min,discordant_observed,discordant_max,discordant_above_min
+pooled,1,1,0,4,8,24,32,40,8
+regime,3,2,0,4,6,28,32,40,4
+system,8,2,0,4,4,32,32,40,0
+block,64,2,1,4,4,32,32,38,0
